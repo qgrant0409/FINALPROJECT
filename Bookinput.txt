@@ -1,0 +1,10 @@
+The hobbit,8.50,25,15.99,J.R.R Tolkien,Fantasy,310
+Gone Girl,7.25,18,14.50,Gillian Flynn,Mystery,422
+Pride and Prejudice,6.00,20,12.99,Jane Austen,Romance,322
+Dracula,5.75,15,11.99,Bram Stoker,Horror,224
+Dune,9.00,30,18.99,Frank Herbert,Scifi,310
+TDVC,7.80,22,16.50,Dan Brown,Thriller,318
+TKAMB,6.50,28,13.99,Harper Lee,Drama,219
+The Shining,8.25,17,17.25,Stephen King,Horror,419
+TFIOS,6.75,24,14.99,John Greene,Romance,189
+The Maze Runner,7.10,19,15.49,James Dashner,Scifi,213
